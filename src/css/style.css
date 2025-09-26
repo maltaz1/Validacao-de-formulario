@@ -1,0 +1,123 @@
+main {
+  font-family: "roboto", sans-serif;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  background: url(../image/bg-repeat.jpg);
+  background-repeat: repeat-x;
+  background-size: contain;
+}
+
+.titulo-duvida {
+  color: #fff;
+  margin-left: 50px;
+}
+
+.titulo-duvida h1 {
+  margin: 0 0 11px 0;
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.titulo-duvida p {
+  width: 300px;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.formulario {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  margin: 0 50px 0 60px;
+  height: auto;
+  padding: 10px 0px 20px 0px;
+  border-radius: 5px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.formulario input:nth-child(1) {
+  margin-top: 30px;
+}
+
+.formulario p {
+  margin: 10px;
+}
+
+.formulario input,
+a {
+  margin: 10px 20px 5px 20px;
+}
+
+.formulario input {
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  width: 400px;
+  height: 45px;
+  border: solid 1px #000;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.formulario input:nth-child(4) {
+  height: 100px;
+  margin-bottom: 5px;
+}
+
+.formulario a {
+  background-color: #3ccc87;
+  padding: 20px 150px;
+  text-decoration: none;
+  text-align: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+.formulario a:hover {
+  background-color: #27ae60;
+  box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+
+textarea {
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  width: 400px;
+  height: 45px;
+  border: solid 1px #000;
+  padding: 10px;
+  border-radius: 5px;
+  height: 100px;
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+
+.formulario .texto-preenchido {
+  border: 2px solid #00c22b;
+}
+
+.formulario .texto-vazio {
+  border: 2px solid #f52e2e;
+}
+
+.formulario .erro {
+  color: #f52e2e;
+  margin-left: 25px;
+  font-size: 15px;
+  display: none;
+}
+
+input:focus{
+  outline: 0;
+}
